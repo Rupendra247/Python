@@ -1,0 +1,1 @@
+# Abstraction is only knowing the outer layer and doesnot know how it works but know it works . It reduces the complexity of the code 
